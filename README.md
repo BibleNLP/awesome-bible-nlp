@@ -27,3 +27,6 @@ A curated list of resources dedicated to Biblical Natural Language Processing
 ## Toolkits
 - [SIL Machine](https://github.com/sillsdev/machine) | [Python version](https://github.com/sillsdev/machine.py) | [JavaScript Version](https://github.com/sillsdev/machine.js): Toolkit for various NLP operations on Biblical content (especially support for Paratext projects).
 - [Wildebeest](https://github.com/uhermjakob/wildebeest): Investigate, repair and normalize text for a wide range of issues at the character level. Especially tested on Biblical content.
+
+## Canon Metadata
+- [Biblical Canon Comparison Dataset](https://github.com/ltvspot/bible-canon-comparison-dataset): Machine-readable book-by-book inclusion matrix and canon counts across six traditions (Jewish, Protestant, Catholic, Eastern Orthodox, Ethiopian Orthodox Tewahedo, and Syriac Peshitta) in CSV and JSON (CC BY 4.0).
